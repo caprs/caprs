@@ -8,19 +8,21 @@ Gosto de transformar ideias em soluções através da tecnologia. Tenho interess
 
 Atualmente, busco aprimorar meus conhecimentos técnicos por meio de projetos acadêmicos, profissionais e pessoais, valorizando a organização, a qualidade do código e o aprendizado contínuo.
 
-## Tecnologias e ferramentas
 
-**Linguagens**
-- JavaScript, TypeScript, Java, HTML e CSS
 
-**Frameworks e tecnologias**
-- Angular, React, Node.js, Express e Spring Boot
+### Linguagens e ferramentas
 
-**Bancos de dados**
-- PostgreSQL, MySQL e MongoDB
+[![My Skills](https://skillicons.dev/icons?i=js,ts,java,html,css,angular,react,nodejs,spring,express&perline=10)](https://skillicons.dev)
 
-**Ferramentas e automação**
-- Git, GitHub, Docker, n8n e Postman
+### Banco de dados
+
+[![My Skills](https://skillicons.dev/icons?i=postgres,mysql,mongodb)](https://skillicons.dev)
+
+### Ferramentas e automação
+
+[![My Skills](https://skillicons.dev/icons?i=git,github,docker,postman,vscode)](https://skillicons.dev)
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 
 ## Projetos em destaque
 
