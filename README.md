@@ -10,7 +10,7 @@ Atualmente, busco aprimorar meus conhecimentos técnicos por meio de projetos ac
 
 
 
-### Linguagens e ferramentas
+### Linguagens e frameworks
 
 [![My Skills](https://skillicons.dev/icons?i=js,ts,java,html,css,angular,react,nodejs,spring,express&perline=10)](https://skillicons.dev)
 
@@ -37,6 +37,13 @@ Atualmente, busco aprimorar meus conhecimentos técnicos por meio de projetos ac
 - Automação de processos
 - Desenvolvimento e integração de APIs
 - Inteligência artificial aplicada a soluções de software
+
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=caprs&show_icons=true&theme=github_dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=caprs&layout=compact&theme=github_dark&hide_border=true)
+
 
 ---
 
